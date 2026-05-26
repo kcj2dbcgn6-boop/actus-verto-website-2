@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Brand */}
           <div className={styles.brand}>
             <AVLogo dark />
-            <p>Management consulting specialists for professional services firms. Operating from the UK and Spain.</p>
+            <p>Technology consulting specialists for the modern organisation. Operating from the UK and Spain.</p>
             <div className={styles.socials}>
               <a href="https://www.linkedin.com/company/actusverto" target="_blank" rel="noopener noreferrer" className={styles.social}>in</a>
               <a href="#" className={styles.social}>tw</a>
