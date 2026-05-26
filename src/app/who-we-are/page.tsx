@@ -38,7 +38,7 @@ export default function WhoWeArePage() {
             <div className={styles.storyContent}>
               <span className="section-label">Our Story</span>
               <h2 className={styles.storyTitle}>Built by people <em>who have been in your seat</em></h2>
-              <p>Actus Verto was founded over two decades ago by practitioners who had led major transformation programmes from within professional services firms and regulated businesses. Frustrated by the gap between strategic advice and practical delivery, we set out to build a different kind of consulting firm.</p>
+              <p>Actus Verto was founded in 2020 by practitioners who had led major transformation programmes from within professional services firms and regulated businesses. Frustrated by the gap between strategic advice and practical delivery, we set out to build a different kind of consulting firm.</p>
               <p>Today, we operate from offices in the UK and Spain, serving clients across Legal, Financial Services, Insurance, Utilities &amp; Energy and Public Sector. Our team of consultants all bring deep operational experience from within the sectors we serve.</p>
               <p>The name Actus Verto — Latin for &#39;act and transform&#39; — reflects our founding conviction: that real transformation only happens through action, not analysis.</p>
             </div>
