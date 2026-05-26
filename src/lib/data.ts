@@ -41,7 +41,7 @@ export const SERVICES = [
     name: 'Intapp Implementation',
     slug: 'intapp-implementation',
     short: 'As an Intapp partner, we lead full-lifecycle implementations of Intapp\'s suite across intake, relationships and time.',
-    long: 'As a certified Intapp implementation partner, we lead end-to-end deployments of Intapp Relationships, Intapp Intake and Intapp Time for law firms and professional services businesses across the UK and Europe. Our implementations combine deep Intapp product knowledge with sector expertise to maximise business value.',
+    long: 'As a certified Intapp implementation partner, we lead end-to-end deployments of Intapp Dealcloud, Intapp Intake, Intapp Walls and Intapp Time for law firms and professional services businesses across the US, UK and Europe. Our implementations combine deep Intapp product knowledge with sector expertise to maximise business value.',
   },
 ];
 
