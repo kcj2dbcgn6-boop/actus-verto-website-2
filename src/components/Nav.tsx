@@ -66,7 +66,7 @@ export default function Nav() {
           <span className={styles.sep}>|</span>
           <Link href="#">Spain</Link>
           <span className={styles.sep}>|</span>
-          <Link href="#">Trust Centre</Link>
+          <a href="https://app.secfix.com/trust/actusverto/a47588a21e2d494fa6e96340e6c4253f" target="_blank" rel="noopener noreferrer">Trust Centre</a>
           <span className={styles.sep}>|</span>
           <Link href="/thinking">Blog</Link>
           <span className={styles.sep}>|</span>
