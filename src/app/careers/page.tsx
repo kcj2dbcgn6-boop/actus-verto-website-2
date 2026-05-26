@@ -122,9 +122,7 @@ export default function CareersPage() {
               send us a speculative application and we will keep your details on file.
             </p>
             <div className={styles.specActions}>
-              <Link href="/contact" className="btn-primary">
-                Get in touch
-              </Link>
+              <a href="mailto:info@actusverto.com" className="btn-primary">Get in touch</a>
             </div>
           </div>
         </div>
