@@ -73,7 +73,7 @@ export default function ContactPage() {
               <div className={styles.sideCard}>
                 <div className={styles.sideIcon}>📍</div>
                 <h3 className={styles.sideTitle}>Manchester</h3>
-                <p className={styles.sideText}>1 Spinningfields Square<br />Manchester, M2 3AE<br />United Kingdom</p>
+                <p className={styles.sideText}>23 Farnworth Street<br />Widnes, WA8 9LH<br />United Kingdom</p>
               </div>
               <div className={styles.sideCard}>
                 <div className={styles.sideIcon}>📍</div>
