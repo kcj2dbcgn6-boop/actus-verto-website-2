@@ -1,5 +1,5 @@
 import styles from './ClientsSection.module.css';
-const CLIENTS = ['Allen & Overy','Barclays','Lloyd\'s','HMRC','National Grid','Freshfields'];
+const CLIENTS = ['Engie','Hargreaves Lansdown','Intapp','Kaluza','South Staffordshire','Electricity North West'];
 export default function ClientsSection() {
   return (
     <section className={styles.section}>
