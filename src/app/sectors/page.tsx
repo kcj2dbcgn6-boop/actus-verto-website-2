@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import Link from 'next/link';
 import { SECTORS } from '@/lib/data';
 import CTASection from '@/components/CTASection';
 import styles from './page.module.css';
@@ -33,9 +32,9 @@ export default function SectorsPage() {
                 <h2 className={styles.name}>{s.name}</h2>
                 <p className={styles.short}>{s.short}</p>
                 <p className={styles.detail}>{s.description}</p>
-                <Link href="/contact" className="btn-primary" style={{ display: 'inline-block', marginTop: 24 }}>
+                <a href="mailto:info@actusverto.com" className="btn-primary" style={{ display: 'inline-block', marginTop: 24 }}>
                   Talk to our {s.name} team →
-                </Link>
+                </a>
               </div>
             </div>
           ))}
