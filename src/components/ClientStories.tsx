@@ -8,7 +8,7 @@ import styles from './ClientStories.module.css';
 const TABS = ['All', 'Legal', 'Financial Services', 'Insurance', 'Public Sector'];
 
 const SECTOR_MAP: Record<string, string> = {
-  'Legal': 'Legal & Legal Tech',
+  'Legal': 'Professional Services',
   'Financial Services': 'Financial Services',
   'Insurance': 'Insurance',
   'Public Sector': 'Public Sector',

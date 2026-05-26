@@ -30,7 +30,7 @@ export default function Footer() {
           {/* Col 3 */}
           <div className={styles.col}>
             <div className={styles.colTitle}>Sectors</div>
-            <Link href="/sectors/legal">Legal &amp; Legal Tech</Link>
+            <Link href="/sectors/legal">Professional Services</Link>
             <Link href="/sectors/financial-services">Financial Services</Link>
             <Link href="/sectors/insurance">Insurance</Link>
             <Link href="/sectors/utilities-energy">Utilities &amp; Energy</Link>

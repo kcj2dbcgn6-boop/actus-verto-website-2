@@ -54,7 +54,7 @@ export default function ContactPage() {
                       <option>Intapp Implementation</option>
                     </optgroup>
                     <optgroup label="Sectors">
-                      <option>Legal &amp; Legal Tech</option>
+                      <option>Professional Services</option>
                       <option>Financial Services</option>
                       <option>Insurance</option>
                       <option>Utilities &amp; Energy</option>

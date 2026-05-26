@@ -33,7 +33,7 @@ const NAV_ITEMS = [
     label: 'Sectors',
     href: '/sectors',
     children: [
-      { label: 'Legal & Legal Tech', href: '/sectors/legal' },
+      { label: 'Professional Services', href: '/sectors/legal' },
       { label: 'Financial Services', href: '/sectors/financial-services' },
       { label: 'Insurance', href: '/sectors/insurance' },
       { label: 'Utilities & Energy', href: '/sectors/utilities-energy' },

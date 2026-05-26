@@ -47,7 +47,7 @@ export const SERVICES = [
 
 export const SECTORS = [
   {
-    name: 'Legal & Legal Tech',
+    name: 'Professional Services',
     slug: 'legal',
     img: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&auto=format&fit=crop&q=80',
     short: 'Operating model, technology and change programmes for law firms and legal tech providers.',
@@ -136,7 +136,7 @@ export const INSIGHTS = [
 
 export const CASE_STUDIES = [
   {
-    sector: 'Legal & Legal Tech',
+    sector: 'Professional Services',
     sectorSlug: 'legal',
     title: 'Global law firm redesigns its operating model to unlock £18m in efficiencies',
     body: 'A top-20 UK law firm engaged Actus Verto to lead an end-to-end operating model review across its business services function. Over 14 months, we redesigned span-of-control structures, introduced a new knowledge management framework, and oversaw a technology consolidation programme.',
