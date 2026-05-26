@@ -105,7 +105,7 @@ export default function WhoWeArePage() {
           <div className={styles.officesGrid}>
             {[
               { city: 'Manchester', country: 'United Kingdom', address: '23 Farnworth Street, Widnes, WA8 9LH', flag: '🇬🇧' },
-              { city: 'Barcelona', country: 'Spain', address: 'Carrer de Provença 123, 08008 Barcelona', flag: '🇪🇸' },
+              { city: 'Barcelona', country: 'Spain', address: 'Barcelona, Spain', flag: '🇪🇸' },
             ].map((o) => (
               <div key={o.city} className={styles.officeCard}>
                 <div className={styles.officeFlag}>{o.flag}</div>

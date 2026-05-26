@@ -78,7 +78,7 @@ export default function ContactPage() {
               <div className={styles.sideCard}>
                 <div className={styles.sideIcon}>📍</div>
                 <h3 className={styles.sideTitle}>Barcelona</h3>
-                <p className={styles.sideText}>Carrer de Provença 123<br />08008 Barcelona<br />Spain</p>
+                <p className={styles.sideText}>Barcelona<br />Spain</p>
               </div>
               <div className={styles.sideCard}>
                 <div className={styles.sideIcon}>✉️</div>
