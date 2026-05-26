@@ -13,7 +13,6 @@ export default function Footer() {
             <p>Technology consulting specialists for the modern organisation. Operating from the UK and Spain.</p>
             <div className={styles.socials}>
               <a href="https://www.linkedin.com/company/actusverto" target="_blank" rel="noopener noreferrer" className={styles.social}>in</a>
-              <a href="#" className={styles.social}>tw</a>
             </div>
           </div>
 
