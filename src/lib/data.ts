@@ -187,8 +187,8 @@ export const CASE_STUDIES = [
 ];
 
 export const TEAM = [
-  { name: 'Darren Ingles', role: 'CEO/COO', img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&auto=format&fit=crop&q=80' },
-  { name: 'Lindsay Barthram', role: 'CRO', img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop&q=80' },
-  { name: 'Andrew Bickerton', role: 'CFO', img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&auto=format&fit=crop&q=80' },
-  { name: 'Amanda Garner', role: 'Chief of Staff', img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&auto=format&fit=crop&q=80' },
+  { name: 'Darren Ingles', role: 'CEO', img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&auto=format&fit=crop&q=80' },
+  { name: 'Lindsay Barthram', role: 'Managing Director Consulting', img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop&q=80' },
+  { name: 'Andrew Bickerton', role: 'Managing Director Utilities', img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&auto=format&fit=crop&q=80' },
+  { name: 'Amanda Garner', role: 'Director of Operations', img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&auto=format&fit=crop&q=80' },
 ];
