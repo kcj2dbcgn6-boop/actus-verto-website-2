@@ -451,3 +451,325 @@
   .dataGrid { grid-template-columns: 1fr; }
   .heroStats { flex-direction: column; gap: 1.5rem; }
 }
+
+/* ── Operating Model Article ────────────────────────────────────────────── */
+.lede {
+  font-size: 1.2rem;
+  font-weight: 300;
+  color: #333;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+/* Tension grid */
+.tensionGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border: 1px solid #e8e8e8;
+  margin: 2.5rem 0;
+}
+
+.tensionCell {
+  padding: 2rem;
+}
+
+.tensionCellPressure {
+  border-right: 1px solid #e8e8e8;
+  background: #fff;
+}
+
+.tensionCellResponse {
+  background: var(--midnight);
+  color: #fff;
+}
+
+.tensionCellLabel {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.tensionCellPressure .tensionCellLabel { color: var(--orange); }
+.tensionCellResponse .tensionCellLabel { color: rgba(255,255,255,0.5); }
+
+.tensionCell ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tensionCellPressure ul li {
+  font-size: 0.92rem;
+  color: #555;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  line-height: 1.5;
+}
+
+.tensionCellResponse ul li {
+  font-size: 0.92rem;
+  color: rgba(255,255,255,0.75);
+  padding: 0.45rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  line-height: 1.5;
+}
+
+.tensionCellPressure ul li:last-child,
+.tensionCellResponse ul li:last-child {
+  border-bottom: none;
+}
+
+.tensionCellPressure ul li::before {
+  content: '→ ';
+  color: #ccc;
+}
+
+.tensionCellResponse ul li::before {
+  content: '✓ ';
+  color: var(--orange);
+}
+
+/* Principles */
+.principle {
+  border: 1px solid #e8e8e8;
+  margin: 2.5rem 0;
+}
+
+.principleHeader {
+  display: flex;
+  gap: 0;
+  background: #f7f8fa;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.principleNum {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 2rem;
+  background: var(--midnight);
+  color: #fff;
+  min-width: 100px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.principleNum span {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 0.25rem;
+}
+
+.principleNum strong {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--orange);
+  line-height: 1;
+}
+
+.principleTitleWrap {
+  padding: 1.5rem 2rem;
+}
+
+.principleLabel {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 0.4rem;
+}
+
+.principleTitle {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--midnight);
+  line-height: 1.35;
+}
+
+.principleBody {
+  padding: 2rem;
+}
+
+.principleBody p {
+  font-size: 0.97rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 1.2rem;
+}
+
+.principleInsight {
+  background: #f7f8fa;
+  border-left: 3px solid var(--orange);
+  padding: 1.25rem 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.principleInsightLabel {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 0.6rem;
+}
+
+.principleInsight p {
+  font-size: 0.9rem !important;
+  color: #555 !important;
+  margin-bottom: 0 !important;
+  line-height: 1.7 !important;
+}
+
+/* Diagnostic */
+.diagnostic {
+  border: 1px solid #e8e8e8;
+  margin: 2.5rem 0;
+}
+
+.diagnosticHeader {
+  background: var(--midnight);
+  color: #fff;
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.diagnosticHeader h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}
+
+.diagnosticHeader span {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.5);
+}
+
+.diagnosticBody {
+  padding: 1.5rem 2rem;
+}
+
+.checkItem {
+  display: flex;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  align-items: flex-start;
+  font-size: 0.93rem;
+  color: #555;
+  line-height: 1.6;
+  transition: color 0.15s;
+}
+
+.checkItem:last-child { border-bottom: none; }
+.checkItemActive { color: var(--midnight); }
+
+.checkBox {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #d0d0d0;
+  border-radius: 3px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  color: #fff;
+  transition: background 0.15s, border-color 0.15s;
+  margin-top: 1px;
+}
+
+.checkBoxChecked {
+  background: var(--orange);
+  border-color: var(--orange);
+}
+
+.checkScore {
+  background: #f7f8fa;
+  padding: 1.25rem 2rem;
+  font-size: 0.9rem;
+  color: #555;
+  border-top: 1px solid #e8e8e8;
+}
+
+/* Closing grid */
+.closingGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+
+.closingCard {
+  background: #f7f8fa;
+  border: 1px solid #e8e8e8;
+  padding: 2rem;
+}
+
+.closingCardIcon {
+  font-size: 1.75rem;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.closingCard h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--midnight);
+  margin-bottom: 0.6rem;
+}
+
+.closingCard p {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.7;
+  margin: 0 !important;
+}
+
+/* CTA band */
+.ctaBand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  background: var(--midnight);
+  padding: 2.5rem 3rem;
+  margin: 3rem 0;
+  flex-wrap: wrap;
+}
+
+.ctaBand h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.ctaBand p {
+  font-size: 0.92rem;
+  color: rgba(255,255,255,0.6) !important;
+  margin: 0 !important;
+  max-width: 500px;
+}
+
+@media (max-width: 768px) {
+  .tensionGrid { grid-template-columns: 1fr; }
+  .tensionCellPressure { border-right: none; border-bottom: 1px solid #e8e8e8; }
+  .closingGrid { grid-template-columns: 1fr; }
+  .ctaBand { flex-direction: column; align-items: flex-start; }
+  .principleHeader { flex-direction: column; }
+  .principleNum { min-width: unset; width: 100%; flex-direction: row; gap: 0.75rem; justify-content: flex-start; padding: 1rem 1.5rem; }
+}
