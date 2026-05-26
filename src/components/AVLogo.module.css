@@ -1,15 +1,13 @@
 .logo {
   display: flex;
   align-items: center;
-  gap: 12px;
   text-decoration: none;
 }
-.mark { width: 32px; height: auto; flex-shrink: 0; }
 .text {
   font-family: var(--font-lato, 'Lato', sans-serif);
   font-weight: 900;
   font-size: 18px;
   letter-spacing: 1px;
-  color: var(--dark);
 }
-.text span { color: var(--orange); }
+.actus { color: #334f72; }
+.verto { color: var(--orange); }
