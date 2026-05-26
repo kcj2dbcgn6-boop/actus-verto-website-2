@@ -112,7 +112,7 @@ export default function WhoWeArePage() {
                 <h3 className={styles.officeCity}>{o.city}</h3>
                 <div className={styles.officeCountry}>{o.country}</div>
                 <p className={styles.officeAddress}>{o.address}</p>
-                <a href="mailto:support@actusverto.com" className={styles.officeLink}>Get in touch →</a>
+                <a href="mailto:info@actusverto.com" className={styles.officeLink}>Get in touch →</a>
               </div>
             ))}
           </div>
