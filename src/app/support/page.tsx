@@ -29,7 +29,7 @@ const SUPPORT_OPTIONS = [
     icon: '💬',
     title: 'Contact us directly',
     desc: 'For urgent matters or general enquiries, reach out to our team through the contact page.',
-    href: 'mailto:info@actusverto.com',
+    href: 'mailto:support@actusverto.com',
     cta: 'Get in touch',
     external: true,
   },
