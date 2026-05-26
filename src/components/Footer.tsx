@@ -52,7 +52,7 @@ export default function Footer() {
         <div className={styles.bottom}>
           <span>© {new Date().getFullYear()} Actus Verto Ltd. All rights reserved.</span>
           <div className={styles.legal}>
-            <Link href="#">Privacy Policy</Link>
+            <Link href="/privacy">Privacy Policy</Link>
             <Link href="#">Cookie Policy</Link>
             <Link href="/terms">Terms of Service</Link>
             <Link href="#">Modern Slavery Act</Link>
