@@ -124,7 +124,7 @@ export default function Nav() {
                 <path d="m21 21-4.35-4.35" />
               </svg>
             </button>
-            <Link href="/contact" className={styles.navCta}>Let&apos;s Connect</Link>
+            <a href="mailto:info@actusverto.com" className={styles.navCta}>Let&apos;s Connect</a>
           </div>
         </div>
       </nav>
