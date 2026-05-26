@@ -17,7 +17,7 @@ const WHY_AV = [
   {
     icon: '🌍',
     title: 'Global reach',
-    desc: 'With offices in London and Madrid and clients across the world, you will work on high-impact engagements with an international dimension.',
+    desc: 'With offices in Manchester and Barcelona and clients across the world, you will work on high-impact engagements with an international dimension.',
   },
   {
     icon: '🚀',

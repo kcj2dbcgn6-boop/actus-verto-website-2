@@ -72,13 +72,13 @@ export default function ContactPage() {
             <div className={styles.sidebar}>
               <div className={styles.sideCard}>
                 <div className={styles.sideIcon}>📍</div>
-                <h3 className={styles.sideTitle}>London</h3>
-                <p className={styles.sideText}>20 Fenchurch Street<br />London, EC3M 3AZ<br />United Kingdom</p>
+                <h3 className={styles.sideTitle}>Manchester</h3>
+                <p className={styles.sideText}>1 Spinningfields Square<br />Manchester, M2 3AE<br />United Kingdom</p>
               </div>
               <div className={styles.sideCard}>
                 <div className={styles.sideIcon}>📍</div>
-                <h3 className={styles.sideTitle}>Madrid</h3>
-                <p className={styles.sideText}>Paseo de la Castellana 89<br />28046 Madrid<br />Spain</p>
+                <h3 className={styles.sideTitle}>Barcelona</h3>
+                <p className={styles.sideText}>Carrer de Provença 123<br />08008 Barcelona<br />Spain</p>
               </div>
               <div className={styles.sideCard}>
                 <div className={styles.sideIcon}>✉️</div>
