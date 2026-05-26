@@ -1,6 +1,6 @@
 import styles from './StatsBand.module.css';
 const STATS = [
-  { num: '150+', label: 'Engagements delivered' },
+  { num: '100+', label: 'Engagements delivered' },
   { num: '£200m+', label: 'Client value generated' },
   { num: '98%', label: 'Client satisfaction score' },
   { num: '5', label: 'Sectors served' },

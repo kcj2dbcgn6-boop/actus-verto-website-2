@@ -27,7 +27,7 @@ export default function Hero() {
           <div className={styles.stripInner}>
             {[
               { num: '20+', label: 'Years of expertise' },
-              { num: '150+', label: 'Engagements delivered' },
+              { num: '100+', label: 'Engagements delivered' },
               { num: '5', label: 'Sectors served' },
               { num: '98%', label: 'Client satisfaction' },
             ].map((s) => (

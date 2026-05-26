@@ -23,7 +23,7 @@ export default function AboutSplit() {
           <div className={styles.stats}>
             {[
               { num: '20+', label: 'Years experience' },
-              { num: '150+', label: 'Engagements' },
+              { num: '100+', label: 'Engagements' },
               { num: 'UK & Spain', label: 'Offices' },
             ].map((s) => (
               <div key={s.label}>
