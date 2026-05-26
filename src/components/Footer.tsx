@@ -54,7 +54,7 @@ export default function Footer() {
           <div className={styles.legal}>
             <Link href="#">Privacy Policy</Link>
             <Link href="#">Cookie Policy</Link>
-            <Link href="#">Terms of Use</Link>
+            <Link href="/terms">Terms of Service</Link>
             <Link href="#">Modern Slavery Act</Link>
           </div>
         </div>
