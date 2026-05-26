@@ -55,7 +55,7 @@ export default function Footer() {
             <Link href="/privacy">Privacy Policy</Link>
             <Link href="#">Cookie Policy</Link>
             <Link href="/terms">Terms of Service</Link>
-            <Link href="#">Modern Slavery Act</Link>
+            <Link href="/modern-slavery">Modern Slavery Act</Link>
           </div>
         </div>
       </div>

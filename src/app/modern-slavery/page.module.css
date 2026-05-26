@@ -1,0 +1,63 @@
+.content {
+  padding: 5rem 0 6rem;
+  background: #fff;
+}
+
+.inner {
+  max-width: 760px;
+}
+
+.inner h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--midnight);
+  margin: 2.5rem 0 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #e8e8e8;
+}
+
+.inner h2:first-child {
+  margin-top: 0;
+  border-top: none;
+}
+
+.inner p {
+  font-size: 0.97rem;
+  color: #444;
+  line-height: 1.8;
+  margin: 0 0 1rem;
+}
+
+.inner ul {
+  margin: 0 0 1rem 1.5rem;
+  padding: 0;
+}
+
+.inner ul li {
+  font-size: 0.97rem;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 0.4rem;
+}
+
+.inner a {
+  color: var(--orange);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.inner a:hover {
+  text-decoration: underline;
+}
+
+.signature {
+  margin: 1.5rem 0;
+  padding: 1.5rem 2rem;
+  border-left: 3px solid var(--orange);
+  background: #f7f8fa;
+}
+
+.signature p {
+  margin: 0;
+  line-height: 1.8;
+}
