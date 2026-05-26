@@ -14,7 +14,7 @@ const NAV_ITEMS = [
       { label: 'Offices', href: '/who-we-are#offices' },
       { label: 'Careers', href: '/careers' },
     ],
-    featured: { label: 'Two decades of transforming professional services', link: '/who-we-are' },
+    featured: { label: 'Over 5 years of transforming the world's leading organisations', link: '/who-we-are' },
   },
   {
     label: 'Services',
