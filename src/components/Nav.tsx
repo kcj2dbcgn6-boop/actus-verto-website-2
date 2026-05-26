@@ -50,7 +50,7 @@ const NAV_ITEMS = [
       { label: 'Articles & Opinions', href: '/thinking#articles' },
       { label: 'Events', href: '/thinking#events' },
     ],
-    featured: { label: 'The Future of Professional Services 2025', link: '/thinking' },
+    featured: { label: 'The Future of Professional Services 2026', link: '/thinking' },
   },
   { label: 'Careers', href: '/careers', children: [] },
   { label: 'Support', href: '/support', children: [] },
