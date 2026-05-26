@@ -1,0 +1,259 @@
+/* ── Support Options Grid ───────────────────────────────────────────────── */
+.optionsSection {
+  padding: 5rem 0;
+  background: #fff;
+}
+
+.optionsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border: 1px solid #e8e8e8;
+}
+
+.optionCard {
+  display: flex;
+  flex-direction: column;
+  padding: 2.5rem 2rem;
+  border-right: 1px solid #e8e8e8;
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.2s;
+}
+
+.optionCard:last-child {
+  border-right: none;
+}
+
+.optionCard:hover {
+  background: #fafafa;
+}
+
+.optionIcon {
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+  line-height: 1;
+}
+
+.optionBar {
+  width: 32px;
+  height: 3px;
+  background: var(--orange);
+  margin-bottom: 1.25rem;
+}
+
+.optionTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--midnight);
+  margin: 0 0 0.75rem;
+}
+
+.optionDesc {
+  font-size: 0.92rem;
+  color: #555;
+  line-height: 1.65;
+  margin: 0 0 1.5rem;
+  flex: 1;
+}
+
+.optionCta {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--orange);
+  letter-spacing: 0.01em;
+  transition: color 0.2s;
+}
+
+.optionCard:hover .optionCta {
+  color: #d4590a;
+}
+
+/* ── Portal CTA Section ─────────────────────────────────────────────────── */
+.portalSection {
+  padding: 5rem 0;
+  background: #f7f8fa;
+}
+
+.portalInner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.portalTitle {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  color: var(--midnight);
+  margin: 0 0 1rem;
+  letter-spacing: -0.02em;
+}
+
+.portalBody {
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 1.7;
+  margin: 0 0 2rem;
+  max-width: 520px;
+}
+
+.portalBtn {
+  display: inline-block;
+  padding: 0.85rem 2rem;
+  background: var(--orange);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.portalBtn:hover {
+  background: #d4590a;
+  transform: translateY(-1px);
+}
+
+/* Portal card */
+.portalCard {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  padding: 2.5rem;
+}
+
+.portalCardIcon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+.portalCardTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--midnight);
+  margin-bottom: 0.5rem;
+}
+
+.portalCardDesc {
+  font-size: 0.92rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+.portalCardLink {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--orange);
+  text-decoration: none;
+  word-break: break-all;
+  margin-bottom: 0.5rem;
+  transition: color 0.2s;
+}
+
+.portalCardLink:hover {
+  color: #d4590a;
+  text-decoration: underline;
+}
+
+.portalCardNote {
+  font-size: 0.78rem;
+  color: #999;
+}
+
+/* ── SLA Band ───────────────────────────────────────────────────────────── */
+.slaSection {
+  padding: 5rem 0;
+  background: var(--midnight);
+}
+
+.slaGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.slaCard {
+  padding: 2.5rem 2rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.slaCard:last-child {
+  border-right: none;
+}
+
+.slaLabel {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 0.75rem;
+}
+
+.slaTime {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.slaDesc {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.5;
+}
+
+/* ── Responsive ─────────────────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .slaGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .slaCard:nth-child(2) {
+    border-right: none;
+  }
+
+  .slaCard:nth-child(1),
+  .slaCard:nth-child(2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+}
+
+@media (max-width: 900px) {
+  .optionsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .optionCard {
+    border-right: none;
+    border-bottom: 1px solid #e8e8e8;
+  }
+
+  .optionCard:last-child {
+    border-bottom: none;
+  }
+
+  .portalInner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .slaGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .slaCard {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .slaCard:last-child {
+    border-bottom: none;
+  }
+}

@@ -53,6 +53,7 @@ const NAV_ITEMS = [
     featured: { label: 'The Future of Professional Services 2025', link: '/thinking' },
   },
   { label: 'Careers', href: '/careers', children: [] },
+  { label: 'Support', href: '/support', children: [] },
 ];
 
 export default function Nav() {
