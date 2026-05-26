@@ -1,0 +1,132 @@
+'use client';
+import Link from 'next/link';
+import AVLogo from './AVLogo';
+import styles from './Nav.module.css';
+
+const NAV_ITEMS = [
+  {
+    label: 'Who We Are',
+    href: '/who-we-are',
+    children: [
+      { label: 'Our Story', href: '/who-we-are#story' },
+      { label: 'Leadership Team', href: '/who-we-are#team' },
+      { label: 'Our Values', href: '/who-we-are#values' },
+      { label: 'Offices', href: '/who-we-are#offices' },
+      { label: 'Careers', href: '/careers' },
+    ],
+    featured: { label: 'Two decades of transforming professional services', link: '/who-we-are' },
+  },
+  {
+    label: 'Services',
+    href: '/services',
+    children: [
+      { label: 'Business Transformation', href: '/services#business-transformation' },
+      { label: 'Operating Model Design', href: '/services#operating-model-design' },
+      { label: 'Technology Strategy', href: '/services#technology-strategy' },
+      { label: 'Change Management', href: '/services#change-management' },
+      { label: 'Regulatory & Compliance', href: '/services#regulatory-compliance' },
+      { label: 'Intapp Implementation', href: '/services#intapp-implementation' },
+    ],
+    featured: { label: 'Is your operating model fit for the next decade?', link: '/thinking' },
+  },
+  {
+    label: 'Sectors',
+    href: '/sectors',
+    children: [
+      { label: 'Legal & Legal Tech', href: '/sectors/legal' },
+      { label: 'Financial Services', href: '/sectors/financial-services' },
+      { label: 'Insurance', href: '/sectors/insurance' },
+      { label: 'Utilities & Energy', href: '/sectors/utilities-energy' },
+      { label: 'Public Sector', href: '/sectors/public-sector' },
+    ],
+    featured: { label: 'Why legal sector firms are reimagining the associate model', link: '/thinking' },
+  },
+  {
+    label: 'Our Thinking',
+    href: '/thinking',
+    children: [
+      { label: 'Reports & Whitepapers', href: '/thinking#reports' },
+      { label: 'Case Studies', href: '/thinking#case-studies' },
+      { label: 'Articles & Opinions', href: '/thinking#articles' },
+      { label: 'Events', href: '/thinking#events' },
+    ],
+    featured: { label: 'The Future of Professional Services 2025', link: '/thinking' },
+  },
+  { label: 'Careers', href: '/careers', children: [] },
+];
+
+export default function Nav() {
+  return (
+    <>
+      {/* Utility bar */}
+      <div className={styles.utilBar}>
+        <div className={`container ${styles.utilInner}`}>
+          <Link href="#">UK</Link>
+          <span className={styles.sep}>|</span>
+          <Link href="#">Spain</Link>
+          <span className={styles.sep}>|</span>
+          <Link href="#">Trust Centre</Link>
+          <span className={styles.sep}>|</span>
+          <Link href="/thinking">Blog</Link>
+          <span className={styles.sep}>|</span>
+          <a href="https://www.linkedin.com/company/actusverto" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+
+      {/* Main nav */}
+      <nav className={styles.nav}>
+        <div className={`container ${styles.inner}`}>
+          {/* Logo */}
+          <div className={styles.logoWrap}>
+            <AVLogo />
+          </div>
+
+          {/* Links */}
+          <ul className={styles.links}>
+            {NAV_ITEMS.map((item) => (
+              <li key={item.label} className={styles.navItem}>
+                <Link href={item.href} className={styles.navLink}>
+                  {item.label}
+                  {item.children.length > 0 && <span className={styles.arrow} />}
+                </Link>
+
+                {item.children.length > 0 && (
+                  <div className={styles.megaMenu}>
+                    <div className={styles.megaCol}>
+                      <div className={styles.megaColTitle}>
+                        {item.label === 'Who We Are' ? 'About' : item.label}
+                      </div>
+                      {item.children.map((child) => (
+                        <Link key={child.label} href={child.href} className={styles.megaLink}>
+                          {child.label}
+                        </Link>
+                      ))}
+                    </div>
+                    {item.featured && (
+                      <div className={styles.megaFeatured}>
+                        <div className={styles.featLabel}>Featured</div>
+                        <div className={styles.featTitle}>{item.featured.label}</div>
+                        <Link href={item.featured.link} className={styles.featLink}>Read more →</Link>
+                      </div>
+                    )}
+                  </div>
+                )}
+              </li>
+            ))}
+          </ul>
+
+          {/* Right */}
+          <div className={styles.navRight}>
+            <button className={styles.searchBtn} aria-label="Search">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.35-4.35" />
+              </svg>
+            </button>
+            <Link href="/contact" className={styles.navCta}>Let&apos;s Connect</Link>
+          </div>
+        </div>
+      </nav>
+    </>
+  );
+}

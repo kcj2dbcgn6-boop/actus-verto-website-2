@@ -1,0 +1,86 @@
+.hero {
+  position: relative;
+  height: 620px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+.img {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1800&auto=format&fit=crop&q=80');
+  background-size: cover;
+  background-position: center;
+  transition: transform 8s ease;
+}
+.hero:hover .img { transform: scale(1.03); }
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(26,37,53,0.88) 50%, rgba(26,37,53,0.3) 100%);
+}
+.content {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 80px;
+  max-width: 660px;
+}
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 18px;
+}
+.headline {
+  font-family: var(--font-lato, 'Lato', sans-serif);
+  font-size: clamp(36px, 4.5vw, 58px);
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.08;
+  margin-bottom: 24px;
+}
+.headline em { font-style: italic; font-weight: 300; }
+.sub {
+  font-size: 17px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.65;
+  margin-bottom: 36px;
+  max-width: 520px;
+}
+.actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+
+/* Strip */
+.strip {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(6px);
+  border-top: 1px solid rgba(255,255,255,0.15);
+  z-index: 3;
+}
+.stripInner { display: flex; gap: 0; }
+.stat {
+  padding: 14px 40px 14px 0;
+  margin-right: 40px;
+  border-right: 1px solid rgba(255,255,255,0.15);
+}
+.stat:last-child { border-right: none; }
+.statNum {
+  font-family: var(--font-lato, 'Lato', sans-serif);
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--orange);
+  line-height: 1;
+}
+.statLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 1px;
+  margin-top: 4px;
+}

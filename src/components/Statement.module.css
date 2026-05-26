@@ -1,0 +1,26 @@
+.section { background: var(--dark); padding: 80px 0; }
+.inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.headline {
+  font-family: var(--font-lato, 'Lato', sans-serif);
+  font-size: clamp(28px, 3.2vw, 44px);
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.1;
+}
+.headline em { font-style: italic; font-weight: 300; color: rgba(255,255,255,0.65); }
+.body {
+  font-size: 16px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.75;
+  margin-bottom: 20px;
+}
+.body strong { font-weight: 700; color: #fff; }
+@media (max-width: 768px) {
+  .inner { grid-template-columns: 1fr; gap: 40px; }
+}

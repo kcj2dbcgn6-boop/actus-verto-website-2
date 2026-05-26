@@ -1,0 +1,219 @@
+/* ── Shared section typography ─────────────────────────────────────────── */
+.sectionTitle {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  color: var(--midnight);
+  margin: 0 0 0.75rem;
+  letter-spacing: -0.02em;
+}
+
+.sectionSub {
+  font-size: 1.05rem;
+  color: #555;
+  max-width: 640px;
+  line-height: 1.7;
+  margin: 0 0 2.5rem;
+}
+
+/* ── Why Actus Verto ────────────────────────────────────────────────────── */
+.whySection {
+  padding: 5rem 0;
+  background: #fff;
+}
+
+.whyGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border: 1px solid #e8e8e8;
+}
+
+.whyCard {
+  padding: 2.5rem 2rem;
+  border-right: 1px solid #e8e8e8;
+  transition: background 0.2s;
+}
+
+.whyCard:last-child {
+  border-right: none;
+}
+
+.whyCard:hover {
+  background: #fafafa;
+}
+
+.whyIcon {
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+  line-height: 1;
+}
+
+.whyBar {
+  width: 32px;
+  height: 3px;
+  background: var(--orange);
+  margin-bottom: 1.25rem;
+}
+
+.whyTitle {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--midnight);
+  margin: 0 0 0.75rem;
+}
+
+.whyDesc {
+  font-size: 0.92rem;
+  color: #555;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ── Open Roles ─────────────────────────────────────────────────────────── */
+.rolesSection {
+  padding: 5rem 0;
+  background: #f7f8fa;
+}
+
+.rolesInner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.rolesLeft .sectionSub {
+  margin-bottom: 2rem;
+}
+
+.rolesBtn {
+  display: inline-block;
+  padding: 0.85rem 2rem;
+  background: var(--orange);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.rolesBtn:hover {
+  background: #d4590a;
+  transform: translateY(-1px);
+}
+
+/* Portal card */
+.portalCard {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  padding: 2.5rem;
+}
+
+.portalIcon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+.portalTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--midnight);
+  margin-bottom: 0.5rem;
+}
+
+.portalDesc {
+  font-size: 0.92rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+.portalLink {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--orange);
+  text-decoration: none;
+  word-break: break-all;
+  margin-bottom: 0.5rem;
+  transition: color 0.2s;
+}
+
+.portalLink:hover {
+  color: #d4590a;
+  text-decoration: underline;
+}
+
+.portalNote {
+  font-size: 0.78rem;
+  color: #999;
+}
+
+/* ── Speculative Applications ───────────────────────────────────────────── */
+.specSection {
+  padding: 5rem 0;
+  background: var(--midnight);
+}
+
+.specInner {
+  max-width: 680px;
+}
+
+.specTitle {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 1rem;
+  letter-spacing: -0.02em;
+}
+
+.specBody {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.7;
+  margin: 0 0 2.5rem;
+}
+
+.specActions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ── Responsive ─────────────────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .whyGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .whyCard:nth-child(2) {
+    border-right: none;
+  }
+
+  .whyCard:nth-child(1),
+  .whyCard:nth-child(2) {
+    border-bottom: 1px solid #e8e8e8;
+  }
+}
+
+@media (max-width: 768px) {
+  .rolesInner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .whyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .whyCard {
+    border-right: none;
+    border-bottom: 1px solid #e8e8e8;
+  }
+
+  .whyCard:last-child {
+    border-bottom: none;
+  }
+}

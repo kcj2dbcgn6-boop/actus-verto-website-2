@@ -1,0 +1,6 @@
+.band { background: var(--light); padding: 56px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+.item { background: #fff; padding: 32px; text-align: center; }
+.num { font-family: var(--font-lato, 'Lato', sans-serif); font-size: 46px; font-weight: 900; color: var(--orange); line-height: 1; }
+.label { font-size: 13px; color: var(--mid); margin-top: 8px; }
+@media (max-width: 768px) { .grid { grid-template-columns: repeat(2, 1fr); } }
