@@ -190,7 +190,7 @@ export const TEAM = [
   { name: 'Darren Ingles', role: 'CEO/COO', img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&auto=format&fit=crop&q=80' },
   { name: 'Lindsay Barthram', role: 'CRO', img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop&q=80' },
   { name: 'Andrew Bickerton', role: 'CFO', img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&auto=format&fit=crop&q=80' },
-  { name: 'Clara Mendez', role: 'Director, Spain', img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&auto=format&fit=crop&q=80' },
+  { name: 'Amanda Garner', role: 'Chief of Staff', img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&auto=format&fit=crop&q=80' },
   { name: 'Tom Aldridge', role: 'Principal, FS', img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=80' },
   { name: 'Priya Nair', role: 'Principal, Public Sector', img: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400&auto=format&fit=crop&q=80' },
 ];
