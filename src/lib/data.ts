@@ -5,43 +5,43 @@ export const SERVICES = [
     num: '01',
     name: 'Business Transformation',
     slug: 'business-transformation',
-    short: 'End-to-end transformation programmes that redesign how your organisation creates and delivers value — from strategy definition through to cultural embedding.',
-    long: 'We lead complex, multi-workstream transformation programmes across business services, operations and technology. Our approach combines structured programme governance with deep change management capability, ensuring that transformation delivers lasting results rather than short-term activity.',
+    short: 'End-to-end transformation programmes that redesign how your organisation creates and delivers value.',
+    long: 'We lead complex, multi-workstream transformation programmes across business services, operations and technology. Our approach combines structured programme governance with deep change management capability, ensuring that transformation delivers lasting results rather than short-term activity.\n\nWe work with leadership teams from strategy definition through to execution, helping organisations navigate the inherent tensions between transformation ambition and business-as-usual delivery. Our consultants embed alongside your teams, building internal capability as well as driving delivery.\n\nOur transformation programmes typically span operating model redesign, technology enablement, workforce change and process improvement — integrated into a coherent programme of change rather than a set of parallel workstreams.\n\nWe bring a distinctive combination of strategic clarity and operational rigour. We do not hand over a slide deck and walk away — we stay in the room until the change is real.',
   },
   {
     num: '02',
     name: 'Operating Model Design',
     slug: 'operating-model-design',
     short: 'Target operating model design and implementation, spanning structure, process, technology and governance dimensions.',
-    long: 'Our operating model work starts with the strategic intent and works backwards to define the optimal organisational design. We cover span-of-control, process architecture, technology enablement, governance frameworks and the people capability required to sustain the new model.',
+    long: 'Our operating model work starts with the strategic intent and works backwards to define the optimal organisational design. We cover span-of-control, process architecture, technology enablement, governance frameworks and the people capability required to sustain the new model.\n\nWe believe operating models fail not because they are poorly designed on paper, but because the transition from current to target state is under-managed. Our approach treats implementation as seriously as design — every operating model engagement includes a structured transition plan with clear accountability.\n\nWe have designed and implemented operating models across professional services, financial services, insurance and utilities — sectors where complexity, regulation and talent dynamics make organisational design genuinely difficult.\n\nOur work typically results in clearer accountability, reduced duplication, faster decision-making and a measurable improvement in organisational performance.',
   },
   {
     num: '03',
     name: 'Technology Strategy',
     slug: 'technology-strategy',
     short: 'Vendor-independent technology strategy and selection, ensuring your technology investments align to business capability needs.',
-    long: 'We help organisations make smarter technology decisions — from defining a strategic roadmap through to supporting vendor selection, business case development and implementation oversight. We are vendor-agnostic and always start from the business problem, not the technology solution.',
+    long: 'We help organisations make smarter technology decisions — from defining a strategic roadmap through to supporting vendor selection, business case development and implementation oversight. We are vendor-agnostic and always start from the business problem, not the technology solution.\n\nTechnology strategy without organisational context is just a product catalogue. We root our technology work in a clear understanding of the business capabilities that need to be enabled, the processes that need to be supported and the data flows that need to be managed.\n\nOur vendor selection work is rigorous and defensible. We design structured evaluation frameworks, run competitive procurement processes and support contract negotiation — ensuring our clients secure the right solution at the right commercial terms.\n\nWe also provide implementation oversight, helping organisations hold their technology partners to account and manage the inherent risks of large-scale technology programmes.',
   },
   {
     num: '04',
     name: 'Change Management',
     slug: 'change-management',
     short: 'Structured change management that builds genuine adoption — not compliance — anchoring new ways of working into your organisation.',
-    long: 'Effective change management is the difference between a project that delivers on paper and one that genuinely transforms how people work. We design and deliver change programmes that move people from awareness through to embedding, with measurable adoption outcomes.',
+    long: 'Effective change management is the difference between a project that delivers on paper and one that genuinely transforms how people work. We design and deliver change programmes that move people from awareness through to embedding, with measurable adoption outcomes.\n\nOur change management approach is grounded in behavioural science and practical delivery experience. We do not rely on communication cascades and training courses alone — we design interventions that address the specific barriers to adoption in your organisational context.\n\nWe work across the full change lifecycle: stakeholder analysis and engagement planning, leadership alignment, communication design, training and capability building, resistance management and post-go-live embedding.\n\nOur change practitioners are experienced in large-scale, complex change environments — including technology implementations, operating model redesigns and regulatory-driven transformation.',
   },
   {
     num: '05',
     name: 'Regulatory & Compliance',
     slug: 'regulatory-compliance',
     short: 'Helping regulated firms design efficient compliance operating models that balance control requirements with the need for agility.',
-    long: 'We work with regulated firms across financial services, insurance and utilities to design compliance operating models that meet regulatory expectations without creating unnecessary drag. Our practitioners bring direct experience of working with the FCA, PRA and other regulators.',
+    long: 'We work with regulated firms across financial services, insurance and utilities to design compliance operating models that meet regulatory expectations without creating unnecessary drag. Our practitioners bring direct experience of working with the FCA, PRA and other regulators.\n\nRegulatory compliance is too often treated as a cost of doing business rather than an opportunity to build organisational resilience. We help firms design compliance frameworks that are proportionate, efficient and genuinely embedded in business-as-usual processes.\n\nOur regulatory work spans compliance operating model design, regulatory change programme delivery, horizon scanning and gap analysis, and preparation for regulatory review or intervention.\n\nWe have supported firms through Consumer Duty implementation, SMCR embedding, operational resilience programmes and a range of prudential and conduct regulatory change initiatives.',
   },
   {
     num: '06',
     name: 'Intapp Implementation',
     slug: 'intapp-implementation',
-    short: 'As an Intapp partner, we lead full-lifecycle implementations of Intapp\'s suite across intake, relationships and time.',
-    long: 'As a certified Intapp implementation partner, we lead end-to-end deployments of Intapp Dealcloud, Intapp Intake, Intapp Walls and Intapp Time for law firms and professional services businesses across the US, UK and Europe. Our implementations combine deep Intapp product knowledge with sector expertise to maximise business value.',
+    short: "As an Intapp partner, we lead full-lifecycle implementations of Intapp's suite across intake, relationships and time.",
+    long: 'As a certified Intapp implementation partner, we lead end-to-end deployments of Intapp Dealcloud, Intapp Intake, Intapp Walls and Intapp Time for law firms and professional services businesses across the US, UK and Europe. Our implementations combine deep Intapp product knowledge with sector expertise to maximise business value.\n\nWe bring a structured implementation methodology that covers discovery and requirements definition, configuration and build, data migration, integration design, testing and quality assurance, training and change management, and post-go-live support.\n\nOur Intapp practitioners have hands-on experience across the full product suite and understand the specific challenges of deploying Intapp in complex, multi-office, multi-jurisdiction law firm environments.\n\nWe work closely with Intapp product teams and stay current with the platform roadmap, ensuring our clients benefit from new functionality and our implementations are built to scale.',
   },
 ];
 
@@ -64,8 +64,8 @@ export const SECTORS = [
     name: 'Insurance',
     slug: 'insurance',
     img: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&auto=format&fit=crop&q=80',
-    short: 'Claims, underwriting and operational transformation for Lloyd\'s and broader insurance markets.',
-    description: 'We work with Lloyd\'s syndicates, London market carriers and broader insurance businesses on operational transformation across claims, underwriting, distribution and finance functions. Our understanding of the Lloyd\'s market structure and oversight frameworks enables us to design solutions that are commercially and operationally viable.',
+    short: "Claims, underwriting and operational transformation for Lloyd's and broader insurance markets.",
+    description: "We work with Lloyd's syndicates, London market carriers and broader insurance businesses on operational transformation across claims, underwriting, distribution and finance functions. Our understanding of the Lloyd's market structure and oversight frameworks enables us to design solutions that are commercially and operationally viable.",
   },
   {
     name: 'Utilities & Energy',
@@ -94,19 +94,11 @@ export const INSIGHTS = [
   },
   {
     tag: 'Operating Model',
-    title: 'The operating model redesign imperative: five principles for 2025',
+    title: 'The operating model redesign imperative: five principles for 2026',
     desc: 'Complexity is rising while margins are under pressure. We set out the five design principles that separate resilient operating models from fragile ones.',
     img: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&auto=format&fit=crop&q=80',
-    slug: 'operating-model-principles-2025',
+    slug: 'operating-model-principles-2026',
     type: 'Article',
-  },
-  {
-    tag: 'Legal Sector',
-    title: 'The new economics of law: how firms are restructuring for profitability',
-    desc: 'Rate pressure and client expectation shifts are forcing law firms to fundamentally rethink their cost and delivery models.',
-    img: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&auto=format&fit=crop&q=80',
-    slug: 'economics-of-law',
-    type: 'Insight',
   },
   {
     tag: 'Change Management',
@@ -115,22 +107,6 @@ export const INSIGHTS = [
     img: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&auto=format&fit=crop&q=80',
     slug: 'transformation-failure',
     type: 'Report',
-  },
-  {
-    tag: 'Regulatory',
-    title: 'Consumer Duty one year on: what good looks like in financial services',
-    desc: 'Twelve months after the FCA\'s Consumer Duty came into force, we assess implementation maturity across the sector and identify the firms setting the standard.',
-    img: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&auto=format&fit=crop&q=80',
-    slug: 'consumer-duty-review',
-    type: 'Report',
-  },
-  {
-    tag: 'Energy Transition',
-    title: 'Organisational readiness for net zero: a framework for utilities',
-    desc: 'Meeting net zero commitments requires more than technology investment — it demands a fundamental rethinking of operating model, capability and culture.',
-    img: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=600&auto=format&fit=crop&q=80',
-    slug: 'net-zero-readiness',
-    type: 'Framework',
   },
 ];
 
@@ -187,8 +163,8 @@ export const CASE_STUDIES = [
 ];
 
 export const TEAM = [
-  { name: 'Darren Ingles', role: 'CEO', img: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&auto=format&fit=crop&q=80' },
-  { name: 'Lindsay Barthram', role: 'Managing Director Consulting', img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop&q=80' },
-  { name: 'Andrew Bickerton', role: 'Managing Director Utilities', img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&auto=format&fit=crop&q=80' },
-  { name: 'Amanda Garner', role: 'Director of Operations', img: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&auto=format&fit=crop&q=80' },
+  { name: 'Darren Ingles', role: 'CEO', img: '/team/darren-ingles.jpg' },
+  { name: 'Lindsay Barthram', role: 'Managing Director Consulting', img: '/team/lindsay-barthram.jpg' },
+  { name: 'Andrew Bickerton', role: 'Managing Director Utilities', img: '/team/andrew-bickerton.jpg' },
+  { name: 'Amanda Garner', role: 'Director of Operations', img: '/team/amanda-garner.jpg' },
 ];

@@ -1,12 +1,17 @@
 import Link from 'next/link';
-import styles from './AVLogo.module.css';
+import Image from 'next/image';
 
 export default function AVLogo({ dark = false }: { dark?: boolean }) {
   return (
-    <Link href="/" className={styles.logo}>
-      <span className={styles.text}>
-        <span className={styles.actus}>actus</span><span className={styles.verto}>verto</span>
-      </span>
+    <Link href="/" style={{ display: 'inline-block', lineHeight: 0 }}>
+      <Image
+        src={dark ? '/logo.png' : '/logo-dark.png'}
+        alt="Actus Verto"
+        width={160}
+        height={63}
+        priority
+        style={{ width: '160px', height: 'auto' }}
+      />
     </Link>
   );
 }

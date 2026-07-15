@@ -28,8 +28,8 @@ export default function ServicesPage() {
                 <h2 className={styles.name}>{s.name}</h2>
               </div>
               <div className={styles.serviceBody}>
-                <p className={styles.lead}>{s.short}</p>
-                <p className={styles.detail}>{s.long}</p>
+                {s.short && <p className={styles.lead}><strong>{s.short}</strong></p>}
+                {s.long.split("\n\n").map((para, i) => <p key={i} className={styles.detail}>{para}</p>)}
                 <a href="mailto:info@actusverto.com" className="btn-primary" style={{ display: 'inline-block', marginTop: 20 }}>
                   Discuss this service →
                 </a>

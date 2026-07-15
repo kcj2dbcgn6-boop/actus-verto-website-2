@@ -230,7 +230,7 @@ function DigitalMaturityArticle() {
               <div className={styles.widget}>
                 <div className={styles.widgetTitle}>Related Reading</div>
                 <ul className={styles.tocList}>
-                  <li><a href="/thinking/operating-model-principles-2025">The Operating Model Redesign Imperative</a></li>
+                  <li><a href="/thinking/operating-model-principles-2026">The Operating Model Redesign Imperative</a></li>
                   <li><a href="/thinking/transformation-failure">Why 70% of Transformations Fail</a></li>
                   <li><a href="/thinking/economics-of-law">The New Economics of Law</a></li>
                 </ul>
@@ -484,6 +484,6 @@ function GenericArticle({ slug }: { slug: string }) {
 
 export default function ArticlePage({ params }: { params: { slug: string } }) {
   if (params.slug === 'digital-maturity-gap') return <DigitalMaturityArticle />;
-  if (params.slug === 'operating-model-principles-2025') return <OperatingModelArticle />;
+  if (params.slug === 'operating-model-principles-2026') return <OperatingModelArticle />;
   return <GenericArticle slug={params.slug} />;
 }

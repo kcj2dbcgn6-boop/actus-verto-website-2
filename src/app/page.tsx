@@ -1,7 +1,7 @@
 import Hero from '@/components/Hero';
 import FeaturedInsights from '@/components/FeaturedInsights';
 import Statement from '@/components/Statement';
-import ClientStories from '@/components/ClientStories';
+// import ClientStories from '@/components/ClientStories';
 import ServicesSection from '@/components/ServicesSection';
 import SectorsSection from '@/components/SectorsSection';
 import AboutSplit from '@/components/AboutSplit';
@@ -17,7 +17,7 @@ export default function HomePage() {
       <Hero />
       <FeaturedInsights />
       <Statement />
-      <ClientStories />
+      {/* <ClientStories /> */}
       <ServicesSection />
       <SectorsSection />
       <AboutSplit />

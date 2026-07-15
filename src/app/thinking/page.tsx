@@ -52,7 +52,7 @@ export default function ThinkingPage() {
       </section>
 
       {/* Case studies */}
-      <section className={styles.csSection} id="case-studies">
+      <section className={styles.csSection} id="case-studies" style={{ display: "none" }}>
         <div className="container">
           <div className="section-header">
             <div>

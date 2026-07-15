@@ -3,6 +3,8 @@ import { Lato, Open_Sans } from 'next/font/google';
 import './globals.css';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
+import { Analytics } from '@vercel/analytics/next';
+import Script from 'next/script';
 
 const lato = Lato({
   subsets: ['latin'],
@@ -41,6 +43,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Nav />
         <main>{children}</main>
         <Footer />
+        <Analytics />
+        <Script
+          type="text/javascript"
+          id="hs-script-loader"
+          async
+          defer
+          src="//js-eu1.hs-scripts.com/145180573.js"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
